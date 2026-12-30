@@ -8,25 +8,25 @@ cask "tuios" do
     end
   end
 
-  version "0.13.3"
+  version "0.14.0"
 
   on_macos do
     on_arm do
-      sha256 "868e62d9a9a710c33eafb453ca7fc41b72acbc871e3023cd5e7d9b8ea3a6dd45"
+      sha256 "9fad71045a1767cfda8339a67bc6e4b838aa6e5cd19d5bf82cbcedccacc48a1d"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/tuios_#{version}_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "fbff539a1dc709173ef9eaa41907fc37e1b9188a38a40e1e0180db9702e1d4b1"
+      sha256 "4b625299df970c134647443ad72cf4e58f62e0784ce38410170b741296abb83c"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/tuios_#{version}_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "e8031f3653766480a4c9da05b57d5ec331b31c022284926126b8dea0f3521225"
+      sha256 "2fb0ce4988000ac3b4d2db954cc33e2ad9018c46b5f5a320667eb7176a0d4dd8"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/tuios_#{version}_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "7bf679bf35c5585f4f4a21aa3f9e9a270c5143f19c6c0c15c851e4cb149e724c"
+      sha256 "bf4ed6c2bf1178c48a04ffa695b1fd94d0dbdda395a40c18058bf23aec8874a5"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/tuios_#{version}_Linux_x86_64.tar.gz"
     end
   end
@@ -46,7 +46,7 @@ cask "tuios" do
 
   zap :not_required
 
-  caveats <<~EOS
+  caveats <<~'EOS'
     The tuios cask is deprecated. Homebrew core has tuios as a formula.
     To move to the formula, run:
       brew uninstall --cask tuios
