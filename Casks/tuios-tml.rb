@@ -6,25 +6,25 @@ cask "tuios-tml" do
     end
   end
 
-  version "0.13.3"
+  version "0.14.0"
 
   on_macos do
     on_arm do
-      sha256 "e9f9ac81f46856f39d1db8e4b240c6f666cc1d35c36190982d250ef66fa67f7b"
+      sha256 "37cc5f5c831cb50d30fcb2317b08eda0b1e93b718f709168d32ed6931aab69f5"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/tml_#{version}_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "fc7e898197c71c49206312bddd7326735a22e75b88d24aa5654c3c90fe7ccd84"
+      sha256 "48813cc2c6898792788914937aaa34720cb656af64a7c2cc3cfa03a2d59b6330"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/tml_#{version}_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "90fc460659f1e182bf930aaa20a079763207c3ff8fa6adf253def6d0f064e02f"
+      sha256 "d9c09130142da77eb3359eb72d8ae6f560d343c269893f474dcba666260900f1"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/tml_#{version}_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "86e008b7c8f784e870f689fc4593c35798efd0d7ec842646514d09249c4e7a16"
+      sha256 "f53453cb4d6a1f36d5d65fd3fb1e6c32bea0edd2deeea4ea9de1013db5f13ab8"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/tml_#{version}_Linux_x86_64.tar.gz"
     end
   end
