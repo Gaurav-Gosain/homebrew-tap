@@ -6,25 +6,25 @@ cask "tuios-sketch" do
     end
   end
 
-  version "0.13.3"
+  version "0.14.0"
 
   on_macos do
     on_arm do
-      sha256 "b189e6421b71203c01d17e88d34bdfc1f70e9bb1c36257244d9f4331a9131690"
+      sha256 "0b115f583b10eaf1e5f01a6edae129046f0505e5f4e781d01b5d569f87d34bac"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/sketch_#{version}_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5b3ca4db29187de965cdedebd28640ac4cdb57822e29846bb2bfe4fee4905493"
+      sha256 "9f9e99968046fe497536f91fb9200f790fb40b0a2bca7abfdff7c3b6eeea4683"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/sketch_#{version}_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "d2c20ed7f5d6ccad112a1d8bddfefa0bb2d118006d661b818f7a8a1308ffeb98"
+      sha256 "ad3c391c38daf5f7279ac256fa167b26b4f5afbfa2ef7e1559e246a4f5db02a7"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/sketch_#{version}_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "aa942a40b870c890f37c70a3c691fa8587274a754af4013a890b0427deef825a"
+      sha256 "280ea5f2bb7e986fb48e3eda998c1866deb21f2462805d00f7dead224c75f74c"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/sketch_#{version}_Linux_x86_64.tar.gz"
     end
   end
