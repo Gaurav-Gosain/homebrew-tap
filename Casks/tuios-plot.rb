@@ -6,25 +6,25 @@ cask "tuios-plot" do
     end
   end
 
-  version "0.13.3"
+  version "0.14.0"
 
   on_macos do
     on_arm do
-      sha256 "fa3b986033b65fea605a2d912292756f36ee6a0bc14ba7c0aa0484f9366a5331"
+      sha256 "dfa1843a4dec1d21551bf530fcd412d4bd2891fee63dccd9ad7503e021c8904b"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/tplot_#{version}_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d1d38a856caa6f6cf1ede36efcc39d63ed956edb35635298bb0707eaa0a18b56"
+      sha256 "3a2e7f3fdc8f679f8b54bf3c571d6ad75a2d21aee33f8c103a6c41ecb8764b4a"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/tplot_#{version}_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "706889045d5713549c7ee3fc81e4b3eacfcc0b7afbdeb287295d48be0b642920"
+      sha256 "b9b046a1299260160b6a626c41635e9ff77da841afe7d0717ffdce4f35f4d927"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/tplot_#{version}_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "674c4f0a3fd4831d32a7359f2898aaef40f07d5e57f3a4f68b5a32ea91898050"
+      sha256 "fe63b66ef917b182b4a6c670e3b5df09d1bf990b4ab53468e88fa7665d9c6a2c"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/tplot_#{version}_Linux_x86_64.tar.gz"
     end
   end
