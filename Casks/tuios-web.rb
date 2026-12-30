@@ -6,25 +6,25 @@ cask "tuios-web" do
     end
   end
 
-  version "0.13.3"
+  version "0.14.0"
 
   on_macos do
     on_arm do
-      sha256 "9eac9a4e60abfd7d4c82d99791bcddf96989c7b23f2dcc87fdab5fe1f6b603f0"
+      sha256 "fed8159ccaadbc6c4d175fc4590b3a169b0e921c82bffe47bc38e0e0ee5d9a31"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/tuios-web_#{version}_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "bcfb25fcb12947f5312281e134499f2fd561991cf47f3b63d5210a6157fe2e3e"
+      sha256 "c0d83eae7d42df153170148d542e2ccabf39dbc589989721321fa5ea6b3a8be2"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/tuios-web_#{version}_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "33e3cb960490810d94b52d43e8ca39dafc93d0039d41f338b967f2050dd88f7a"
+      sha256 "48e65f2c8c2388202b91e6f7c77379294bd6bec95364297226cf284112454221"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/tuios-web_#{version}_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "209531f847fdebeee8998ccab00140b6d254218210f452e30bdb770e93a4c1ca"
+      sha256 "052b92e637e90cbbe173ae130bbae415e34f16dcc0840fe6d545013409430564"
       url "https://github.com/Gaurav-Gosain/tuios/releases/download/v#{version}/tuios-web_#{version}_Linux_x86_64.tar.gz"
     end
   end
